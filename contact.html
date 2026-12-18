@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Echoes of History</title>
+  <meta name="description" content="Contact Echoes of History with questions, ideas or feedback.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Echoes of History logo" width="40" height="40"><span>Echoes of History</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Contact us</h1></div></section>
+    <section class="section">
+      <div class="container two-col">
+        <form id="contact-form" novalidate>
+          <h2>Send us a message</h2>
+          <div class="form-row"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="form-row"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="form-row"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required></div>
+          <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h2>Visit or call</h2>
+          <address>
+            Echoes of History<br>
+            Al-Jamiaa Street<br>
+            Hilla, Babil, Iraq
+          </address>
+          <p>Phone: <a href="tel:+9647700000003">+964 770 000 0003</a></p>
+          <p>Email: <a href="mailto:info@echoes-of-history.example">info@echoes-of-history.example</a></p>
+          <p>Hours: Sunday - Thursday, 9:00 AM - 4:00 PM</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Echoes of History. An educational history project from Hilla, Iraq.</p>
+      <p><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
